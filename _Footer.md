@@ -1,1 +1,1 @@
-This wiki available under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). © Turing Technologies
+This wiki available under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). © 2015 Turing Technologies

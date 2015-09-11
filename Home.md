@@ -1,5 +1,3 @@
 # News
 
-### Documentation
-
 # About

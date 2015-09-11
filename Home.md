@@ -1,6 +1,8 @@
 # News
 
-**Status:** In development to fix this [issue](https://github.com/krimin-killr21/MaterialScrollBar/issues/6). Expect fix before Monday, September 14.
+**Status:** No ongoing development. Feel free to make suggestions or report bugs.
+
+**September 11, 2015 -** Version 4.0.1 released. Bug fixes, mostly for APIs 11-, though it does affect all APIs. See the changelog for details.
 
 **September 10, 2015 -** Version 4.0.0 released. Major revision requiring redesign of previous implementations. See the change log for details. No further development is scheduled, so the release should be considered stable, however the library is still very much active and will be developed further as the want arises.
 

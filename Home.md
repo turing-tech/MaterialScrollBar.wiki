@@ -1,3 +1,9 @@
 # News
 
+**September 10, 2015 -** Version 4.0.0 released. Major revision requiring redesign of previous implementations. See the change log for details. No further development is scheduled, so the release should be considered stable, however the library is still very much active and will be developed further as the want arises.
+
 # About
+
+MaterialScrollBar is an Android library that brings the Material Design 5.1 scrollbar to pre-5.1 devices and is designed for recyclerViews.
+
+The library is developed by an amature develop from the United States. Communication about the library should be conducted in either English or French, unless you feel significantly more confidant in German, in which case you may also communicate in German.

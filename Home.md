@@ -1,6 +1,6 @@
 # News
 
-**Status:** No ongoing development. Feel free to make suggestions or report bugs.
+**Status:** Development to refine the four setColour functions to comply with compatibility standards, add versitility and remove bugs. ETA: 0-1 days.  Feel free to make suggestions or report bugs.
 
 **September 11, 2015 -** Version 4.0.1 released. Bug fixes, mostly for APIs 11-, though it does affect all APIs. See the changelog for details.
 

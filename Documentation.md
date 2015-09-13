@@ -99,3 +99,9 @@ Use this to alter the colour of text in the indicator. Useful if the background 
 **Default:** True
 
 Use this to change whether the bar should deploy and hide as motion occours (true) or if it should always be present (false).
+
+####setScrollBarHidden(Boolean hidden)
+
+**Default:** false
+
+Use this to change whether the bar should pretend like it doesn't exist. For example, if the recyclerView is empty or an animation requires the bar's removal.

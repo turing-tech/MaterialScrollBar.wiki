@@ -2,6 +2,8 @@
 
 **Status:** No ongoing development. Feel free to make suggestions or report bugs.
 
+**September 22, 2015 -** Version 5.0.0 released. Bug and cosmetic fixes. API incrementation due to addition of setColourRes() methods and alteration to the behaviour of previous setColour() methods.
+
 **September 12/13, 2015 -** Version 4.1.0 released. Bug fixes for colour assignment. Added one new method to the API. Added app testing. See changelog for details.
 
 **September 11, 2015 -** Version 4.0.1 released. Bug fixes, mostly for APIs 11-, though it does affect all APIs. See the changelog for details.

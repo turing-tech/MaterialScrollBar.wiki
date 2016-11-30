@@ -1,4 +1,4 @@
-This tutorial is designed for a situation in which you want to have headers of one size and elements of another. Because the vanilla scroll logic is counting on every element being the same size, it won't work properly in this situation with a bit of extra work on your part. Luckily, we've developed a special class to help you out. Just follow this tutorial for some easy help.
+This tutorial is designed for a situation in which you want to have headers of one size and elements of another. Because the vanilla scroll logic is counting on every element being the same size, it won't work properly in this situation without a bit of extra work on your part. Luckily, we've developed a special class to help you out. Just follow this tutorial for some easy help.
 
 #Step 1
 
